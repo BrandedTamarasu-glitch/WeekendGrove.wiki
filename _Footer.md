@@ -1,0 +1,1 @@
+[Versioned guide source](https://github.com/BrandedTamarasu-glitch/WeekendGrove/tree/main/docs/guide) · [README](https://github.com/BrandedTamarasu-glitch/WeekendGrove#readme) · [MIT license](https://github.com/BrandedTamarasu-glitch/WeekendGrove/blob/main/LICENSE)
