@@ -10,3 +10,5 @@
 - [Troubleshooting](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Troubleshooting)
 
 [Repository & README](https://github.com/BrandedTamarasu-glitch/WeekendGrove)
+
+- [Portable itineraries and automatic backups](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Portable-itineraries-and-backups)
