@@ -2,7 +2,7 @@
 
 [Guide home](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Home) · [Everyday use](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Settings-and-everyday-use)
 
-Weather is optional and needs **no API key**. It adds condition text/icons and Fahrenheit high/low temperatures inside the generated Saturday/Sunday cards. It never changes suggestions automatically. Optional [Plan B](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Settings-and-everyday-use.md#optional-weather-aware-plan-b) uses a valid existing forecast to offer explicit indoor swaps, with configurable precipitation/condition triggers. Wind is not requested or used.
+Weather is optional and needs **no API key**. It adds condition text/icons and Fahrenheit high/low temperatures inside the generated Saturday/Sunday cards. It never changes suggestions automatically. Optional [Plan B](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Settings-and-everyday-use#optional-weather-aware-plan-b) uses a valid existing forecast to offer explicit indoor swaps, with configurable precipitation/condition triggers. Wind is not requested or used.
 
 1. Choose your weekend in **Plan** and generate a plan.
 2. Open **Settings → Weather**, or **Weather settings** on either day card.

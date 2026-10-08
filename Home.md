@@ -13,6 +13,7 @@ Weekend Grove is a small self-hosted idea bank and weekend planner. Keep a list 
 | Learn the app | [Settings and everyday use](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Settings-and-everyday-use) |
 | Connect your own Geoapify account | [API keys and discovery](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/API-keys-and-discovery) |
 | See the weekend forecast | [Weather](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Weather) |
+| Download/print an itinerary or configure automatic copies | [Portable itineraries and backups](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Portable-itineraries-and-backups) |
 | Move, back up or update an installation | [Backups and upgrades](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Backups-and-upgrades) |
 | Resolve an installation problem | [Troubleshooting](https://github.com/BrandedTamarasu-glitch/WeekendGrove/wiki/Troubleshooting) |
 
